@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Scan outputs (don't commit real scan results/reports by default)
+scan_report.json
+scan_report.html
+*.log
+
+.DS_Store
+.vscode/
+.idea/
